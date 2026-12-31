@@ -1,7 +1,7 @@
 <!doctype html><html lang="fa" dir="rtl"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>MOBIN | Birthday Event</title><style>
 *{box-sizing:border-box}body{margin:0;background:#08090d;color:#f2f3f7;font-family:Tahoma,Arial,sans-serif;min-height:100vh;overflow-x:hidden}body:before{content:"";position:fixed;inset:0;z-index:-1;background:radial-gradient(ellipse at 50% 12%,#343842 0%,#11131a 35%,#08090d 75%)}main{max-width:540px;margin:auto;min-height:100vh;display:flex;flex-direction:column;justify-content:center;padding:24px}header{direction:ltr;font:11px monospace;letter-spacing:3px;color:#a9afbc;display:flex;justify-content:space-between;border-bottom:1px solid #555b67;padding:14px 0}section{padding:28px 0;text-align:center;animation:enter .5s ease}section[hidden]{display:none}h1{font:900 clamp(52px,17vw,96px)/1 Arial,sans-serif;letter-spacing:5px;margin:20px 0;background:linear-gradient(#fff,#a4aab7,#eee);color:transparent;background-clip:text}h2{font-size:27px;margin:15px 0}p{line-height:2;color:#d0d3dd}.tag{direction:ltr;color:#b9c0ce;font:12px monospace;letter-spacing:3px}.panel{border:1px solid #515765;background:#14171f;border-radius:14px;padding:20px;margin:16px 0;box-shadow:0 0 28px #aab7d010}button,.link{font: bold 15px Tahoma,Arial,sans-serif;cursor:pointer;border:1px solid #bfc5d1;border-radius:9px;background:#d8dce5;color:#101218;padding:14px 20px;display:inline-block;text-decoration:none;margin:6px 0;width:100%}button:active{transform:scale(.98)}input{width:100%;padding:14px;border:1px solid #777e8e;border-radius:8px;background:#090a0e;color:white;font-size:18px;text-align:center}small{color:#b4bac7} .art{height:150px;position:relative;overflow:hidden;border:1px solid #4a4f5b;border-radius:12px;background:linear-gradient(145deg,#343945,#0b0d13 65%)}.art svg{width:100%;height:100%}.level{font:900 50px Arial;letter-spacing:4px;color:#dce0e9}.status{min-height:24px;color:#ffb8b8}audio{width:100%;margin:12px 0}footer{direction:ltr;text-align:center;font:10px monospace;letter-spacing:2px;color:#8e95a5;padding:15px 0}.spark{position:fixed;top:-15px;width:8px;height:12px;background:#c9d0df;pointer-events:none;animation:fall 2.8s linear forwards}@keyframes fall{to{transform:translateY(110vh) rotate(600deg)}}@keyframes enter{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}@media(prefers-reduced-motion:reduce){*{animation:none!important}}
-</style><div id="musicbox" hidden style="position:fixed;bottom:8px;left:8px;z-index:5;background:#171a22;border:1px solid #555b67;border-radius:10px;padding:8px;max-width:220px;text-align:center"><div style="font:11px Arial;color:#ddd">♫ Always Been You</div><div id="ytplayer"></div><button id="musicToggle" style="padding:6px;margin:3px 0;font-size:12px" onclick="toggleMusic()">⏸ Music</button></div><main><header><span>◈ BIRTHDAY EVENT</span><span>01 / 06</span></header>
-<section id="s0"><div class="tag">PLAYER ONE • TABI</div><h1>MOBIN</h1><div class="art"><svg viewBox="0 0 360 150" preserveAspectRatio="xMidYMid slice"><defs><linearGradient id="g"><stop stop-color="#505663"/><stop offset="1" stop-color="#c6ccd7"/></linearGradient></defs><path d="M0 120L95 35 160 105 230 25 360 120V150H0Z" fill="#20242e"/><path d="M-20 140L110 20 190 95 280 10 390 100" fill="none" stroke="url(#g)" stroke-width="2"/><path d="M180 32l34 20v42l-34 20-34-20V52z" fill="#12151c" stroke="#c8cdd7" stroke-width="2"/><path d="M162 79l18-24 18 24-18 15z" fill="#aeb5c4"/></svg></div><p>یک رویداد ویژه برای بازیکن TABI</p><button onclick="startMusic();go(1)">▶ PRESS START</button></section>
+</style><div id="musicbox" style="position:fixed;bottom:8px;left:8px;z-index:5;background:#171a22;border:1px solid #555b67;border-radius:10px;padding:8px;max-width:220px;text-align:center"><div style="font:11px Arial;color:#ddd">♫ Music</div><audio id="bgMusic" loop preload="auto" playsinline src="music.mp3"></audio><button id="musicToggle" style="padding:6px;margin:3px 0;font-size:12px" onclick="toggleMusic(event)">⏸ Music</button></div><main><header><span>◈ BIRTHDAY EVENT</span><span>01 / 06</span></header>
+<section id="s0"><div class="tag">PLAYER ONE • TABI</div><h1>MOBIN</h1><div class="art"><svg viewBox="0 0 360 150" preserveAspectRatio="xMidYMid slice"><defs><linearGradient id="g"><stop stop-color="#505663"/><stop offset="1" stop-color="#c6ccd7"/></linearGradient></defs><path d="M0 120L95 35 160 105 230 25 360 120V150H0Z" fill="#20242e"/><path d="M-20 140L110 20 190 95 280 10 390 100" fill="none" stroke="url(#g)" stroke-width="2"/><path d="M180 32l34 20v42l-34 20-34-20V52z" fill="#12151c" stroke="#c8cdd7" stroke-width="2"/><path d="M162 79l18-24 18 24-18 15z" fill="#aeb5c4"/></svg></div><p>یک رویداد ویژه برای بازیکن TABI</p><button onclick="go(1)">▶ PRESS START</button></section>
 <section id="s1" hidden><div class="tag">PLAYER PROFILE</div><h2>پروفایل بازیکن</h2><div class="panel"><div class="level">TABI</div><p>نام بازیکن: مبین<br>عنوان: Birthday Player</p><div class="tag">LEVEL 18</div></div><button onclick="go(2);celebrate()">🏆 UNLOCK LEVEL 18</button></section>
 <section id="s2" hidden><div class="tag">ACHIEVEMENT UNLOCKED</div><div class="level">LVL 18</div><h2>تولدت مبارک مبین! 🎂</h2><p>یک مرحله‌ی تازه از بازی زندگی شروع شد.</p><button onclick="go(3)">🔒 SECRET MISSION</button></section>
 <section id="s3" hidden><div class="tag">SECURITY CHECK</div><h2>رنگ مورد علاقه‌ی دُرسا چیه؟</h2><p>برای باز کردن پیام مخفی، رمز رو وارد کن.</p><form onsubmit="unlock(event)"><input id="pass" placeholder="رمز ورود" autocomplete="off" required><button>UNLOCK</button></form><div class="status" id="status" aria-live="polite"></div></section>
@@ -11,9 +11,41 @@ function go(n){document.querySelectorAll('section').forEach((s,i)=>s.hidden=i!==
 function unlock(e){e.preventDefault();let v=document.getElementById('pass').value.trim().replace(/ي/g,'ی').replace(/ك/g,'ک');if(v==='صورتی'){document.getElementById('status').textContent='';go(4);celebrate()}else document.getElementById('status').textContent='ACCESS DENIED — دوباره تلاش کن'}
 function celebrate(){if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;for(let i=0;i<45;i++){let s=document.createElement('i');s.className='spark';s.style.left=Math.random()*100+'vw';s.style.animationDelay=Math.random()*.7+'s';document.body.appendChild(s);setTimeout(()=>s.remove(),3700)}}
 </script><script>
-let player=null, ready=false, requested=false, musicPlaying=false, resumeAfterVoice=false;
-function startMusic(){requested=true;document.getElementById('musicbox').hidden=false;if(ready){player.setVolume(35);player.playVideo()}else if(!document.getElementById('ytapi')){let t=document.createElement('script');t.id='ytapi';t.src='https://www.youtube.com/iframe_api';document.head.appendChild(t)}}
-function onYouTubeIframeAPIReady(){player=new YT.Player('ytplayer',{height:'120',width:'200',videoId:'uthJFbHn9Rs',playerVars:{playsinline:1,controls:1},events:{onReady:function(e){ready=true;e.target.setVolume(35);if(requested)e.target.playVideo()},onStateChange:function(e){musicPlaying=e.data===YT.PlayerState.PLAYING;document.getElementById('musicToggle').textContent=musicPlaying?'⏸ Music':'▶ Music'},onAutoplayBlocked:function(){document.getElementById('musicToggle').textContent='▶ Play music'},onError:function(){document.getElementById('musicToggle').textContent='Open song';document.getElementById('musicToggle').onclick=function(){window.open('https://www.youtube.com/watch?v=uthJFbHn9Rs','_blank')}}}})}
-function toggleMusic(){if(!ready){startMusic();return}if(musicPlaying)player.pauseVideo();else player.playVideo()}
-const voice=document.getElementById('voice');voice.addEventListener('play',()=>{if(ready){resumeAfterVoice=musicPlaying;player.setVolume(8)}});function restoreMusic(){if(ready)player.setVolume(35)}voice.addEventListener('pause',restoreMusic);voice.addEventListener('ended',restoreMusic);
+const bgMusic=document.getElementById('bgMusic');
+const musicToggleBtn=document.getElementById('musicToggle');
+const BASE_VOL=0.35;            // normal music volume
+const DUCK_VOL=BASE_VOL*0.20;   // 80% reduction while voice plays = 0.07
+let musicWanted=true;           // user hasn't paused it manually
+bgMusic.volume=BASE_VOL;
+
+function playMusic(){
+  musicWanted=true;
+  bgMusic.volume=BASE_VOL;
+  const p=bgMusic.play();
+  if(p) p.catch(()=>{ /* browser blocked autoplay: will retry on first click/tap */ });
+}
+function toggleMusic(e){
+  if(e) e.stopPropagation();
+  if(bgMusic.paused){ musicWanted=true; playMusic(); }
+  else { musicWanted=false; bgMusic.pause(); }
+}
+bgMusic.addEventListener('play',()=>musicToggleBtn.textContent='\u23F8 Music');
+bgMusic.addEventListener('pause',()=>musicToggleBtn.textContent='\u25B6 Music');
+
+// --- Autoplay: try immediately on page load ---
+playMusic();
+
+// --- Browsers block sound-autoplay before any interaction, so retry on the
+//     very first click / tap / keypress anywhere (e.g. opening the link + tapping) ---
+['pointerdown','touchstart','click','keydown'].forEach(ev=>
+  document.addEventListener(ev,()=>{ if(musicWanted && bgMusic.paused) playMusic(); },{passive:true})
+);
+
+// --- Duck music by 80% while the secret voice message plays, then restore ---
+const voice=document.getElementById('voice');
+voice.addEventListener('play',()=>{ bgMusic.volume=DUCK_VOL; });
+['pause','ended'].forEach(ev=>voice.addEventListener(ev,()=>{
+  bgMusic.volume=BASE_VOL;
+  if(musicWanted && bgMusic.paused) playMusic();
+}));
 </script></html>
